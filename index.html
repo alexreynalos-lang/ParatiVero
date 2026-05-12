@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi amorchito</title>
+    <style>
+        :root {
+            --color-fondo: #fff5f7;
+            --color-primario: #ff4d6d;
+            --color-texto: #4a4a4a;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 90%;
+            background: white;
+            margin: 40px 0;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(255, 77, 109, 0.1);
+            text-align: center;
+        }
+
+        h1 {
+            color: var(--color-primario);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .foto-placeholder {
+            width: 100%;
+            height: 400px;
+            background-color: #f0f0f0;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px 0;
+            
+        }
+
+        .foto-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .mensaje {
+            line-height: 1.6;
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+        }
+
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link-boton {
+            background-color: var(--color-primario);
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+
+        .link-boton:hover {
+            transform: scale(1.05);
+            background-color: #ff758f;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 20px;
+            font-style: italic;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- TÍTULO: Puedes modificarlo aquí -->
+        <h1>Feliz 8 meses junto a ti :3 </h1>
+
+        <!-- IMAGEN: Cambia 'tu-foto.jpg' por el nombre de tu archivo de imagen -->
+        <div class="foto-placeholder">
+            <img src="imagenes/Captura.PNG" alt="Nuestra Foto">
+            <!-- Si no tienes la imagen aún, aparecerá este cuadro gris -->
+        </div>
+
+        <!-- TEXTO: Escribe tu dedicatoria aquí -->
+        <div class="mensaje">
+            <p>Estos 8 meses junto a ti han sido un conjunto de emociones. Ya sea de lo bueno hasta lo malo pero sin importar te sigo amando y te amaré por siempre. He aprendido mucho, asi sea aprendiendo de mis errores o pensar antes de actuar. Fuera de eso, me hace muy feliz estar a tu lado. Eres alguien muy admirable, nunca piensas en rendirte si no en lograr tus objetivos si te lo propones, quiza alla baches en tu camino pero yo se que tu vas a poder levantarte y superarlos. Te amo mucho.
+            </p>
+        </div>
+
+        <!-- BOTONES DE LINK: Cambia el texto y el href (enlace) -->
+        <div class="links-container">
+            <a href="https://youtu.be/oyTy4ZnYa2w" class="link-boton" target="_blank">🎵 </a>
+            
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA: Pon tu nombre aquí -->
+    <footer>
+        Con mucho amor, Ale
+    </footer>
+
+</body>
+</html>
